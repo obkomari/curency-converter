@@ -1,0 +1,33 @@
+[06-Jul-2026 20:16:23 UTC] PHP Warning:  file_get_contents(https://openexchangerates.org/api/latest.json?app_id=Add Your api key here): Failed to open stream: HTTP request failed! HTTP/1.1 400 BAD_REQUEST
+ in /home/tanzttsi/api.foodova.com/config.php on line 3
+[06-Jul-2026 20:16:23 UTC] PHP Warning:  Trying to access array offset on null in /home/tanzttsi/api.foodova.com/config.php on line 6
+[06-Jul-2026 20:16:23 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/tanzttsi/api.foodova.com/config.php on line 6
+[06-Jul-2026 20:16:23 UTC] PHP Warning:  Undefined variable $currency in /home/tanzttsi/api.foodova.com/index.php on line 3
+[06-Jul-2026 20:16:23 UTC] PHP Warning:  Undefined variable $rate in /home/tanzttsi/api.foodova.com/index.php on line 3
+[06-Jul-2026 20:16:23 UTC] PHP Fatal error:  Uncaught TypeError: array_combine(): Argument #1 ($keys) must be of type array, null given in /home/tanzttsi/api.foodova.com/index.php:3
+Stack trace:
+#0 /home/tanzttsi/api.foodova.com/index.php(3): array_combine()
+#1 {main}
+  thrown in /home/tanzttsi/api.foodova.com/index.php on line 3
+[06-Jul-2026 20:16:27 UTC] PHP Warning:  file_get_contents(https://openexchangerates.org/api/latest.json?app_id=Add Your api key here): Failed to open stream: HTTP request failed! HTTP/1.1 400 BAD_REQUEST
+ in /home/tanzttsi/api.foodova.com/config.php on line 3
+[06-Jul-2026 20:16:27 UTC] PHP Warning:  Trying to access array offset on null in /home/tanzttsi/api.foodova.com/config.php on line 6
+[06-Jul-2026 20:16:27 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/tanzttsi/api.foodova.com/config.php on line 6
+[06-Jul-2026 20:16:27 UTC] PHP Warning:  Undefined variable $currency in /home/tanzttsi/api.foodova.com/index.php on line 3
+[06-Jul-2026 20:16:27 UTC] PHP Warning:  Undefined variable $rate in /home/tanzttsi/api.foodova.com/index.php on line 3
+[06-Jul-2026 20:16:27 UTC] PHP Fatal error:  Uncaught TypeError: array_combine(): Argument #1 ($keys) must be of type array, null given in /home/tanzttsi/api.foodova.com/index.php:3
+Stack trace:
+#0 /home/tanzttsi/api.foodova.com/index.php(3): array_combine()
+#1 {main}
+  thrown in /home/tanzttsi/api.foodova.com/index.php on line 3
+[06-Jul-2026 20:16:38 UTC] PHP Warning:  file_get_contents(https://openexchangerates.org/api/latest.json?app_id=Add Your api key here): Failed to open stream: HTTP request failed! HTTP/1.1 400 BAD_REQUEST
+ in /home/tanzttsi/api.foodova.com/config.php on line 3
+[06-Jul-2026 20:16:38 UTC] PHP Warning:  Trying to access array offset on null in /home/tanzttsi/api.foodova.com/config.php on line 6
+[06-Jul-2026 20:16:38 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/tanzttsi/api.foodova.com/config.php on line 6
+[06-Jul-2026 20:16:38 UTC] PHP Warning:  Undefined variable $currency in /home/tanzttsi/api.foodova.com/index.php on line 3
+[06-Jul-2026 20:16:38 UTC] PHP Warning:  Undefined variable $rate in /home/tanzttsi/api.foodova.com/index.php on line 3
+[06-Jul-2026 20:16:38 UTC] PHP Fatal error:  Uncaught TypeError: array_combine(): Argument #1 ($keys) must be of type array, null given in /home/tanzttsi/api.foodova.com/index.php:3
+Stack trace:
+#0 /home/tanzttsi/api.foodova.com/index.php(3): array_combine()
+#1 {main}
+  thrown in /home/tanzttsi/api.foodova.com/index.php on line 3
